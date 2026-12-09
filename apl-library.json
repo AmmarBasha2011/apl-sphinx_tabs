@@ -1,20 +1,20 @@
 {
-  "name": "sphinx_tabs",
-  "package": "sphinx-tabs",
-  "version": "1.0.0",
-  "title": "مكتبة sphinx_tabs — مكتبة sphinx_tabs للغة APL للغة APL",
-  "description": "مكتبة sphinx_tabs للغة APL. كلمات عربية للغة APL تلف حزمة sphinx_tabs.",
-  "entry": "sphinx_tabs_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sphinx-tabs"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sphinx_tabs"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sphinx_tabs"
+ "name": "sphinx_tabs",
+ "package": "sphinx-tabs",
+ "version": "1.0.0",
+ "title": "مكتبة sphinx_tabs للغة APL",
+ "description": "مكتبة sphinx_tabs للغة APL. كلمات عربية للغة APL تلف حزمة sphinx_tabs.",
+ "entry": "sphinx_tabs_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sphinx-tabs"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sphinx_tabs"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sphinx_tabs"
 }
